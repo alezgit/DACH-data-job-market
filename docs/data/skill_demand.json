@@ -2,177 +2,185 @@
  {
   "skill": "ai_agents",
   "skill_category": "genai",
-  "n_postings": 269,
+  "n_postings": 255,
   "pct_postings": 7.4,
-  "avg_age_days": 52.4,
+  "avg_age_days": 47.8,
   "snapshot_date": "2026-11-27T00:00:00.000"
  },
  {
   "skill": "sap",
   "skill_category": "enterprise",
-  "n_postings": 223,
-  "pct_postings": 6.2,
-  "avg_age_days": 58.9,
+  "n_postings": 207,
+  "pct_postings": 6.0,
+  "avg_age_days": 61.4,
   "snapshot_date": "2026-11-27T00:00:00.000"
  },
  {
   "skill": "llm",
   "skill_category": "genai",
-  "n_postings": 170,
-  "pct_postings": 4.7,
-  "avg_age_days": 53.0,
-  "snapshot_date": "2026-11-27T00:00:00.000"
- },
- {
-  "skill": "azure",
-  "skill_category": "cloud",
-  "n_postings": 157,
-  "pct_postings": 4.3,
-  "avg_age_days": 36.4,
+  "n_postings": 168,
+  "pct_postings": 4.9,
+  "avg_age_days": 51.5,
   "snapshot_date": "2026-11-27T00:00:00.000"
  },
  {
   "skill": "genai",
   "skill_category": "genai",
-  "n_postings": 155,
+  "n_postings": 152,
+  "pct_postings": 4.4,
+  "avg_age_days": 44.0,
+  "snapshot_date": "2026-11-27T00:00:00.000"
+ },
+ {
+  "skill": "azure",
+  "skill_category": "cloud",
+  "n_postings": 149,
   "pct_postings": 4.3,
-  "avg_age_days": 43.4,
+  "avg_age_days": 37.1,
   "snapshot_date": "2026-11-27T00:00:00.000"
  },
  {
   "skill": "datawarehouse",
   "skill_category": "practice",
-  "n_postings": 131,
+  "n_postings": 124,
   "pct_postings": 3.6,
-  "avg_age_days": 46.3,
-  "snapshot_date": "2026-11-27T00:00:00.000"
- },
- {
-  "skill": "sql",
-  "skill_category": "language",
-  "n_postings": 113,
-  "pct_postings": 3.1,
-  "avg_age_days": 21.9,
+  "avg_age_days": 48.0,
   "snapshot_date": "2026-11-27T00:00:00.000"
  },
  {
   "skill": "databricks",
   "skill_category": "platform",
-  "n_postings": 113,
+  "n_postings": 106,
   "pct_postings": 3.1,
-  "avg_age_days": 45.4,
+  "avg_age_days": 46.5,
   "snapshot_date": "2026-11-27T00:00:00.000"
  },
  {
-  "skill": "etl",
-  "skill_category": "practice",
-  "n_postings": 93,
-  "pct_postings": 2.6,
-  "avg_age_days": 44.0,
+  "skill": "sql",
+  "skill_category": "language",
+  "n_postings": 100,
+  "pct_postings": 2.9,
+  "avg_age_days": 24.2,
   "snapshot_date": "2026-11-27T00:00:00.000"
  },
  {
   "skill": "powerbi",
   "skill_category": "bi",
-  "n_postings": 92,
-  "pct_postings": 2.5,
-  "avg_age_days": 39.2,
+  "n_postings": 90,
+  "pct_postings": 2.6,
+  "avg_age_days": 39.0,
   "snapshot_date": "2026-11-27T00:00:00.000"
  },
  {
   "skill": "snowflake",
   "skill_category": "warehouse",
-  "n_postings": 91,
-  "pct_postings": 2.5,
-  "avg_age_days": 24.9,
+  "n_postings": 88,
+  "pct_postings": 2.6,
+  "avg_age_days": 25.7,
+  "snapshot_date": "2026-11-27T00:00:00.000"
+ },
+ {
+  "skill": "etl",
+  "skill_category": "practice",
+  "n_postings": 82,
+  "pct_postings": 2.4,
+  "avg_age_days": 46.2,
   "snapshot_date": "2026-11-27T00:00:00.000"
  },
  {
   "skill": "python",
   "skill_category": "language",
-  "n_postings": 86,
-  "pct_postings": 2.4,
-  "avg_age_days": 27.4,
+  "n_postings": 78,
+  "pct_postings": 2.3,
+  "avg_age_days": 29.6,
   "snapshot_date": "2026-11-27T00:00:00.000"
  },
  {
   "skill": "prompting",
   "skill_category": "genai",
-  "n_postings": 68,
+  "n_postings": 66,
   "pct_postings": 1.9,
   "avg_age_days": 5.8,
   "snapshot_date": "2026-11-27T00:00:00.000"
  },
  {
-  "skill": "aws",
-  "skill_category": "cloud",
-  "n_postings": 55,
-  "pct_postings": 1.5,
-  "avg_age_days": 31.6,
-  "snapshot_date": "2026-11-27T00:00:00.000"
- },
- {
-  "skill": "rag",
-  "skill_category": "genai",
-  "n_postings": 53,
-  "pct_postings": 1.5,
-  "avg_age_days": 73.6,
-  "snapshot_date": "2026-11-27T00:00:00.000"
- },
- {
   "skill": "dbt",
   "skill_category": "transform",
-  "n_postings": 53,
-  "pct_postings": 1.5,
-  "avg_age_days": 24.7,
+  "n_postings": 49,
+  "pct_postings": 1.4,
+  "avg_age_days": 22.2,
+  "snapshot_date": "2026-11-27T00:00:00.000"
+ },
+ {
+  "skill": "aws",
+  "skill_category": "cloud",
+  "n_postings": 49,
+  "pct_postings": 1.4,
+  "avg_age_days": 34.8,
   "snapshot_date": "2026-11-27T00:00:00.000"
  },
  {
   "skill": "gcp",
   "skill_category": "cloud",
-  "n_postings": 52,
+  "n_postings": 47,
   "pct_postings": 1.4,
-  "avg_age_days": 24.1,
+  "avg_age_days": 26.5,
+  "snapshot_date": "2026-11-27T00:00:00.000"
+ },
+ {
+  "skill": "rag",
+  "skill_category": "genai",
+  "n_postings": 42,
+  "pct_postings": 1.2,
+  "avg_age_days": 54.5,
   "snapshot_date": "2026-11-27T00:00:00.000"
  },
  {
   "skill": "cicd",
   "skill_category": "devops",
-  "n_postings": 34,
+  "n_postings": 32,
   "pct_postings": 0.9,
-  "avg_age_days": 44.2,
+  "avg_age_days": 46.4,
   "snapshot_date": "2026-11-27T00:00:00.000"
  },
  {
   "skill": "spark",
   "skill_category": "processing",
-  "n_postings": 29,
+  "n_postings": 28,
   "pct_postings": 0.8,
-  "avg_age_days": 30.3,
+  "avg_age_days": 30.8,
   "snapshot_date": "2026-11-27T00:00:00.000"
  },
  {
   "skill": "kubernetes",
   "skill_category": "devops",
   "n_postings": 26,
-  "pct_postings": 0.7,
-  "avg_age_days": 18.5,
+  "pct_postings": 0.8,
+  "avg_age_days": 14.2,
   "snapshot_date": "2026-11-27T00:00:00.000"
  },
  {
   "skill": "deeplearning",
   "skill_category": "nlp_cv",
-  "n_postings": 22,
+  "n_postings": 21,
   "pct_postings": 0.6,
-  "avg_age_days": 45.4,
+  "avg_age_days": 46.8,
   "snapshot_date": "2026-11-27T00:00:00.000"
  },
  {
   "skill": "cv",
   "skill_category": "nlp_cv",
-  "n_postings": 20,
+  "n_postings": 19,
   "pct_postings": 0.6,
-  "avg_age_days": 64.2,
+  "avg_age_days": 66.8,
+  "snapshot_date": "2026-11-27T00:00:00.000"
+ },
+ {
+  "skill": "openai_api",
+  "skill_category": "genai",
+  "n_postings": 18,
+  "pct_postings": 0.5,
+  "avg_age_days": 60.3,
   "snapshot_date": "2026-11-27T00:00:00.000"
  },
  {
@@ -180,37 +188,29 @@
   "skill_category": "genai",
   "n_postings": 18,
   "pct_postings": 0.5,
-  "avg_age_days": 60.9,
-  "snapshot_date": "2026-11-27T00:00:00.000"
- },
- {
-  "skill": "openai_api",
-  "skill_category": "genai",
-  "n_postings": 17,
-  "pct_postings": 0.5,
-  "avg_age_days": 63.9,
+  "avg_age_days": 60.2,
   "snapshot_date": "2026-11-27T00:00:00.000"
  },
  {
   "skill": "nlp",
   "skill_category": "nlp_cv",
-  "n_postings": 16,
-  "pct_postings": 0.4,
-  "avg_age_days": 58.9,
-  "snapshot_date": "2026-11-27T00:00:00.000"
- },
- {
-  "skill": "finetuning",
-  "skill_category": "genai",
-  "n_postings": 15,
-  "pct_postings": 0.4,
-  "avg_age_days": 63.2,
+  "n_postings": 17,
+  "pct_postings": 0.5,
+  "avg_age_days": 55.5,
   "snapshot_date": "2026-11-27T00:00:00.000"
  },
  {
   "skill": "java",
   "skill_category": "language",
-  "n_postings": 13,
+  "n_postings": 15,
+  "pct_postings": 0.4,
+  "avg_age_days": 41.3,
+  "snapshot_date": "2026-11-27T00:00:00.000"
+ },
+ {
+  "skill": "finetuning",
+  "skill_category": "genai",
+  "n_postings": 14,
   "pct_postings": 0.4,
   "avg_age_days": 47.6,
   "snapshot_date": "2026-11-27T00:00:00.000"
@@ -224,51 +224,43 @@
   "snapshot_date": "2026-11-27T00:00:00.000"
  },
  {
-  "skill": "postgres",
-  "skill_category": "database",
-  "n_postings": 10,
-  "pct_postings": 0.3,
-  "avg_age_days": 31.3,
-  "snapshot_date": "2026-11-27T00:00:00.000"
- },
- {
-  "skill": "bigquery",
-  "skill_category": "warehouse",
-  "n_postings": 10,
-  "pct_postings": 0.3,
-  "avg_age_days": 60.9,
-  "snapshot_date": "2026-11-27T00:00:00.000"
- },
- {
   "skill": "oracle",
   "skill_category": "database",
-  "n_postings": 10,
+  "n_postings": 11,
   "pct_postings": 0.3,
-  "avg_age_days": 58.1,
+  "avg_age_days": 55.2,
+  "snapshot_date": "2026-11-27T00:00:00.000"
+ },
+ {
+  "skill": "postgres",
+  "skill_category": "database",
+  "n_postings": 9,
+  "pct_postings": 0.3,
+  "avg_age_days": 19.8,
   "snapshot_date": "2026-11-27T00:00:00.000"
  },
  {
   "skill": "tableau",
   "skill_category": "bi",
-  "n_postings": 10,
+  "n_postings": 9,
   "pct_postings": 0.3,
-  "avg_age_days": 29.4,
+  "avg_age_days": 31.1,
+  "snapshot_date": "2026-11-27T00:00:00.000"
+ },
+ {
+  "skill": "bigquery",
+  "skill_category": "warehouse",
+  "n_postings": 8,
+  "pct_postings": 0.2,
+  "avg_age_days": 54.9,
   "snapshot_date": "2026-11-27T00:00:00.000"
  },
  {
   "skill": "git",
   "skill_category": "devops",
-  "n_postings": 9,
-  "pct_postings": 0.2,
-  "avg_age_days": 53.8,
-  "snapshot_date": "2026-11-27T00:00:00.000"
- },
- {
-  "skill": "mssql",
-  "skill_category": "database",
   "n_postings": 8,
   "pct_postings": 0.2,
-  "avg_age_days": 79.5,
+  "avg_age_days": 58.5,
   "snapshot_date": "2026-11-27T00:00:00.000"
  },
  {
@@ -276,7 +268,7 @@
   "skill_category": "ml_framework",
   "n_postings": 6,
   "pct_postings": 0.2,
-  "avg_age_days": 12.3,
+  "avg_age_days": 12.2,
   "snapshot_date": "2026-11-27T00:00:00.000"
  },
  {
@@ -292,7 +284,15 @@
   "skill_category": "devops",
   "n_postings": 6,
   "pct_postings": 0.2,
-  "avg_age_days": 7.7,
+  "avg_age_days": 5.2,
+  "snapshot_date": "2026-11-27T00:00:00.000"
+ },
+ {
+  "skill": "mssql",
+  "skill_category": "database",
+  "n_postings": 6,
+  "pct_postings": 0.2,
+  "avg_age_days": 83.3,
   "snapshot_date": "2026-11-27T00:00:00.000"
  },
  {
@@ -309,6 +309,14 @@
   "n_postings": 5,
   "pct_postings": 0.1,
   "avg_age_days": 6.0,
+  "snapshot_date": "2026-11-27T00:00:00.000"
+ },
+ {
+  "skill": "qlik",
+  "skill_category": "bi",
+  "n_postings": 5,
+  "pct_postings": 0.1,
+  "avg_age_days": 97.6,
   "snapshot_date": "2026-11-27T00:00:00.000"
  },
  {
@@ -336,35 +344,11 @@
   "snapshot_date": "2026-11-27T00:00:00.000"
  },
  {
-  "skill": "qlik",
-  "skill_category": "bi",
-  "n_postings": 4,
-  "pct_postings": 0.1,
-  "avg_age_days": 121.0,
-  "snapshot_date": "2026-11-27T00:00:00.000"
- },
- {
-  "skill": "airflow",
-  "skill_category": "orchestr",
-  "n_postings": 4,
-  "pct_postings": 0.1,
-  "avg_age_days": 42.0,
-  "snapshot_date": "2026-11-27T00:00:00.000"
- },
- {
   "skill": "redshift",
   "skill_category": "warehouse",
   "n_postings": 4,
   "pct_postings": 0.1,
   "avg_age_days": 19.0,
-  "snapshot_date": "2026-11-27T00:00:00.000"
- },
- {
-  "skill": "sagemaker",
-  "skill_category": "mlops",
-  "n_postings": 4,
-  "pct_postings": 0.1,
-  "avg_age_days": 7.0,
   "snapshot_date": "2026-11-27T00:00:00.000"
  },
  {
@@ -376,11 +360,11 @@
   "snapshot_date": "2026-11-27T00:00:00.000"
  },
  {
-  "skill": "r_lang",
-  "skill_category": "language",
+  "skill": "airflow",
+  "skill_category": "orchestr",
   "n_postings": 3,
   "pct_postings": 0.1,
-  "avg_age_days": 10.3,
+  "avg_age_days": 55.7,
   "snapshot_date": "2026-11-27T00:00:00.000"
  },
  {
@@ -408,11 +392,11 @@
   "snapshot_date": "2026-11-27T00:00:00.000"
  },
  {
-  "skill": "ssis",
-  "skill_category": "legacy",
+  "skill": "r_lang",
+  "skill_category": "language",
   "n_postings": 2,
   "pct_postings": 0.1,
-  "avg_age_days": 1.0,
+  "avg_age_days": 15.0,
   "snapshot_date": "2026-11-27T00:00:00.000"
  },
  {
@@ -437,6 +421,14 @@
   "n_postings": 1,
   "pct_postings": 0.0,
   "avg_age_days": 29.0,
+  "snapshot_date": "2026-11-27T00:00:00.000"
+ },
+ {
+  "skill": "sagemaker",
+  "skill_category": "mlops",
+  "n_postings": 1,
+  "pct_postings": 0.0,
+  "avg_age_days": 0.0,
   "snapshot_date": "2026-11-27T00:00:00.000"
  },
  {
